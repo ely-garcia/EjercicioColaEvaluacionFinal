@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\EjercicioColaFinalCorteII\EjercicioCaso2\obj\Debug\net9.0\EjercicioCaso2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\EjercicioColaFinalCorteII\EjercicioCaso2\obj\Debug\net9.0\EjercicioCaso2.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\EjercicioColaFinalCorteII\EjercicioCaso2\obj\Debug\net9.0\EjercicioCaso2.AssemblyInfo.cs
+C:\Users\HP\Desktop\EjercicioColaFinalCorteII\EjercicioCaso2\obj\Debug\net9.0\EjercicioCaso2.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\EjercicioColaFinalCorteII\EjercicioCaso2\bin\Debug\net9.0\EjercicioCaso2.exe
+C:\Users\HP\Desktop\EjercicioColaFinalCorteII\EjercicioCaso2\bin\Debug\net9.0\EjercicioCaso2.deps.json
+C:\Users\HP\Desktop\EjercicioColaFinalCorteII\EjercicioCaso2\bin\Debug\net9.0\EjercicioCaso2.runtimeconfig.json
+C:\Users\HP\Desktop\EjercicioColaFinalCorteII\EjercicioCaso2\bin\Debug\net9.0\EjercicioCaso2.dll
+C:\Users\HP\Desktop\EjercicioColaFinalCorteII\EjercicioCaso2\bin\Debug\net9.0\EjercicioCaso2.pdb
+C:\Users\HP\Desktop\EjercicioColaFinalCorteII\EjercicioCaso2\obj\Debug\net9.0\EjercicioCaso2.dll
+C:\Users\HP\Desktop\EjercicioColaFinalCorteII\EjercicioCaso2\obj\Debug\net9.0\refint\EjercicioCaso2.dll
+C:\Users\HP\Desktop\EjercicioColaFinalCorteII\EjercicioCaso2\obj\Debug\net9.0\EjercicioCaso2.pdb
+C:\Users\HP\Desktop\EjercicioColaFinalCorteII\EjercicioCaso2\obj\Debug\net9.0\EjercicioCaso2.genruntimeconfig.cache
+C:\Users\HP\Desktop\EjercicioColaFinalCorteII\EjercicioCaso2\obj\Debug\net9.0\ref\EjercicioCaso2.dll
